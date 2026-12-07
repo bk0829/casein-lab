@@ -2,3 +2,4 @@ streamlit>=1.40
 pandas>=2.0
 numpy>=1.24
 Pillow>=10
+supabase>=2.10,<3
